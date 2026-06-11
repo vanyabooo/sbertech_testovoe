@@ -1,0 +1,5 @@
+pytest==8.2.0
+allure-pytest==2.13.5
+requests==2.31.0
+PyJWT==2.8.0
+cryptography==42.0.5
